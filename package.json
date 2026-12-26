@@ -1,0 +1,90 @@
+{
+  "name": "destructwar-network",
+  "version": "1.0.0",
+  "description": "Real ICMP ping, jitter, packet loss, traceroute and DNS testing for Windows with live charts and JSON or CSV export.",
+  "license": "MIT",
+  "author": "DestructWar",
+  "type": "module",
+  "private": true,
+  "homepage": "https://github.com/DestructWar/destructwar-network#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DestructWar/destructwar-network.git"
+  },
+  "bugs": "https://github.com/DestructWar/destructwar-network/issues",
+  "keywords": [
+    "network-diagnostics",
+    "ping",
+    "icmp",
+    "traceroute",
+    "latency",
+    "jitter",
+    "packet-loss",
+    "dns",
+    "windows",
+    "electron"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "sample": "node server/index.js --sample",
+    "desktop": "electron .",
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p .",
+    "screenshots": "node scripts/screenshots.js",
+    "package": "electron-builder --win nsis --publish never"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.1.2"
+  },
+  "build": {
+    "appId": "io.github.destructwar.network",
+    "productName": "DestructWar Network",
+    "copyright": "Copyright (c) 2026 DestructWar",
+    "directories": {
+      "output": "release",
+      "buildResources": "desktop"
+    },
+    "files": [
+      "app/**",
+      "server/**",
+      "desktop/main.cjs",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "server/**/*.ps1",
+      "server/**/*.cs"
+    ],
+    "electronLanguages": [
+      "en-US"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "desktop/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "destructwar-network-setup-${version}.${ext}",
+      "packElevateHelper": false
+    },
+    "publish": null
+  },
+  "overrides": {
+    "tar": "^8.2.1",
+    "app-builder-lib": {
+      "minimatch": "^11.0.27",
+      "semver": "^7.8.6"
+    },
+    "@electron/universal": {
+      "minimatch": "^11.0.27"
+    }
+  }
+}

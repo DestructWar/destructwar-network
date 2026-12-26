@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DestructWar Network</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="ds/ds.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+  <h1 class="brand"><i data-icon="ping"></i><div>Network <span>DestructWar</span></div></h1>
+  <nav class="nav" id="nav" role="tablist"><button role="tab" data-value="monitor"><i data-icon="activity"></i>Latency</button><button role="tab" data-value="trace"><i data-icon="route"></i>Trace route</button><button role="tab" data-value="dns"><i data-icon="dns"></i>DNS</button></nav>
+  <div class="end" id="monitor-actions"><button class="btn" id="export" disabled><i data-icon="download"></i>Export</button><button class="btn primary" id="toggle" disabled><i data-icon="play"></i>Start</button></div>
+</header>
+<main id="monitor" class="monitor">
+  <aside>
+    <form id="add"><label class="field"><span>Host name or IP address</span><div class="row"><input class="input" id="host" autocomplete="off" spellcheck="false" placeholder="example.com" maxlength="253"><button class="btn square" aria-label="Add target"><i data-icon="plus"></i></button></div></label></form>
+    <div class="quick" id="quick"></div>
+    <label class="field"><span>Send a packet every</span><select class="input" id="interval"><option value="500">0.5 seconds</option><option value="1000" selected>1 second</option><option value="2000">2 seconds</option><option value="5000">5 seconds</option></select></label>
+    <label class="field"><span>Packet size</span><select class="input" id="size"><option value="32" selected>32 bytes</option><option value="512">512 bytes</option><option value="1472">1,472 bytes, full frame</option></select></label>
+    <label class="field"><span>Chart shows</span><select class="input" id="window"><option value="200" selected>Last 200 packets</option><option value="1000">Last 1,000 packets</option><option value="0">Whole session</option></select></label>
+    <section id="verdict" class="note" hidden></section>
+  </aside>
+  <section class="targets" id="targets"></section>
+  <div class="empty" id="empty"><i data-icon="ping" class="xl"></i><h2>Add a host to measure</h2><p>Packets are real ICMP echo requests sent by Windows. Add your router and one remote host to see where a problem starts.</p></div>
+</main>
+<main id="trace" class="page" hidden>
+  <form id="trace-form" class="ask"><label class="field grow"><span>Trace the route to</span><input class="input" id="trace-host" autocomplete="off" spellcheck="false" placeholder="example.com" maxlength="253" required></label><label class="check"><input type="checkbox" id="trace-names">Look up names</label><button class="btn primary" id="trace-go"><i data-icon="route"></i>Trace</button></form>
+  <div id="hops"></div>
+</main>
+<main id="dns" class="page" hidden>
+  <form id="dns-form" class="ask"><label class="field grow"><span>Name to look up</span><input class="input" id="dns-name" autocomplete="off" spellcheck="false" value="example.com" maxlength="253" required></label><label class="field"><span>Record</span><select class="input" id="dns-type"><option>A</option><option>AAAA</option><option>MX</option><option>TXT</option><option>NS</option><option>CNAME</option><option>SOA</option></select></label><button class="btn primary"><i data-icon="search"></i>Look up</button></form>
+  <p class="muted small" id="dns-note"></p><div id="dns-out"></div>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

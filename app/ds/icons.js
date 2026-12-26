@@ -1,0 +1,26 @@
+// Interface icons used by this tool, drawn for the DestructWar design system. Generated file.
+/** @type {Record<string, string>} */
+export const ICONS = {
+  'activity': '<path d="M2 12h4.2L9.5 3.5l5 17L17.8 12H22"/>',
+  'braces': '<path d="M8.5 3H8a3.5 3.5 0 0 0-3.5 3.5V9A3 3 0 0 1 2 12a3 3 0 0 1 2.5 3v2.5A3.5 3.5 0 0 0 8 21h.5M15.5 3h.5a3.5 3.5 0 0 1 3.5 3.5V9a3 3 0 0 0 2.5 3 3 3 0 0 0-2.5 3v2.5A3.5 3.5 0 0 1 16 21h-.5"/>',
+  'check': '<path d="M4 12.8l5.2 5.2L20 6.5"/>',
+  'check-circle': '<circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.3l2.9 2.9 5.5-6"/>',
+  'close': '<path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/>',
+  'close-circle': '<circle cx="12" cy="12" r="9.5"/><path d="M9 9l6 6M15 9l-6 6"/>',
+  'code': '<path d="M8 6.5L3 11.3a1 1 0 0 0 0 1.4l5 4.8M16 6.5l5 4.8a1 1 0 0 1 0 1.4l-5 4.8M13.7 4l-3.4 16"/>',
+  'dns': '<rect x="3" y="3" width="18" height="7" rx="2.8"/><circle cx="7" cy="6.5" r="1.15" fill="currentColor" stroke="none"/><path d="M12 10v3.5M12 13.5H6.5a2 2 0 0 0-2 2V17M12 13.5h5.5a2 2 0 0 1 2 2V17M12 13.5V17"/><circle cx="4.5" cy="19.2" r="2"/><circle cx="12" cy="19.2" r="2"/><circle cx="19.5" cy="19.2" r="2"/>',
+  'download': '<path d="M12 3v12.5M7 10.8l5 5 5-5M3 16.5V18a3.5 3.5 0 0 0 3.5 3.5h11A3.5 3.5 0 0 0 21 18v-1.5"/>',
+  'globe': '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.6 4 5.8 4 9.5s-1.3 6.9-4 9.5c-2.7-2.6-4-5.8-4-9.5s1.3-6.9 4-9.5z"/>',
+  'lightbulb': '<path d="M9 17.5c0-2-3.5-3.7-3.5-8.3a6.5 6.5 0 0 1 13 0c0 4.6-3.5 6.3-3.5 8.3zM9.5 21.5h5M12 17.5V13"/>',
+  'monitor': '<rect x="2.5" y="3.5" width="19" height="13" rx="3.5"/><path d="M12 16.5v4M8 20.5h8"/>',
+  'ping': '<circle cx="12" cy="12" r="2.2"/><path d="M7.7 16.3a6.1 6.1 0 0 1 0-8.6M16.3 7.7a6.1 6.1 0 0 1 0 8.6M4.7 19.3a10.3 10.3 0 0 1 0-14.6M19.3 4.7a10.3 10.3 0 0 1 0 14.6"/>',
+  'play': '<path d="M6.5 5.2a2 2 0 0 1 3-1.7l10.7 6.7a2.1 2.1 0 0 1 0 3.6L9.5 20.5a2 2 0 0 1-3-1.7z"/>',
+  'plus': '<path d="M12 4v16M4 12h16"/>',
+  'refresh': '<path d="M21 3.5V9h-5.5M20.3 9A9 9 0 1 0 21 12.8"/>',
+  'route': '<circle cx="5.5" cy="18.5" r="3"/><circle cx="18.5" cy="5.5" r="3"/><path d="M8.5 18.5H16a3.25 3.25 0 0 0 0-6.5H8a3.25 3.25 0 0 1 0-6.5h7.5"/>',
+  'router': '<rect x="2.5" y="13" width="19" height="7.5" rx="3"/><path d="M17 13V9.5M13.8 6.4a4.7 4.7 0 0 1 6.4 0M11.7 4a8 8 0 0 1 10.3 0"/><circle cx="6.5" cy="16.8" r="1.15" fill="currentColor" stroke="none"/><circle cx="10.2" cy="16.8" r="1.15" fill="currentColor" stroke="none"/>',
+  'search': '<circle cx="10.8" cy="10.8" r="8.3"/><path d="M16.8 16.8l4.7 4.7"/>',
+  'stop': '<rect x="4" y="4" width="16" height="16" rx="4"/>',
+  'table': '<rect x="2.5" y="2.5" width="19" height="19" rx="5"/><path d="M2.5 8.5h19M2.5 15h19M9 8.5v13"/>',
+  'warning': '<path d="M9.6 4.4a2.8 2.8 0 0 1 4.8 0l7 12.1a2.8 2.8 0 0 1-2.4 4.2H5a2.8 2.8 0 0 1-2.4-4.2zM12 9v4.5"/><circle cx="12" cy="17" r="1.2" fill="currentColor" stroke="none"/>',
+};
